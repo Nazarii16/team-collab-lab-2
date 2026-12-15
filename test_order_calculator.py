@@ -24,4 +24,3 @@ def test_vip_only_discount():
 
 def test_combined_discounts():
     assert calculate_total([1000.0, 1000.0], True) == 1710.0
-    
